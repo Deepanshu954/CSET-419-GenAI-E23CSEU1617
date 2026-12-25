@@ -5,16 +5,10 @@ This directory contains the implementation of a Variational Autoencoder (VAE) tr
 ## Project Structure
 - `vae_lab.py`: Main Python script implementing the VAE architecture, training loop, and visualization.
 - `VAE_Documentation.md`: Detailed explanation of VAE concepts and the code implementation.
-- `requirements.txt`: List of Python dependencies.
 - `GenAI-Lab-Week3.docx`: Original lab instructions.
 
 ## Requirements
 - Python 3.x
-- Standard libraries listed in `requirements.txt`:
-  - `torch`
-  - `torchvision`
-  - `matplotlib`
-  - `numpy`
 
 ## Installation
 1. Create a virtual environment (optional but recommended):
@@ -24,7 +18,7 @@ This directory contains the implementation of a Variational Autoencoder (VAE) tr
    ```
 2. Install dependencies:
    ```bash
-   pip install -r requirements.txt
+   pip install torch torchvision matplotlib numpy
    ```
 
 ## Usage

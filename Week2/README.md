@@ -13,7 +13,7 @@ This project implements a basic Generative Adversarial Network (GAN) to generate
 
 Install dependencies using:
 ```bash
-pip install -r requirements.txt
+pip install torch torchvision matplotlib numpy tqdm
 ```
 
 ## Usage
